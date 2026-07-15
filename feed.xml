@@ -13,86 +13,13 @@
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
     <atom:link href="https://paunoski97-debug.github.io/4tv-podcast-rss/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>2026-07-14</lastBuildDate>
+    <lastBuildDate>2026-07-15</lastBuildDate>
     <item>
-      <title>Мундокас 17.06.2026</title>
-      <description>Мундокас 17.06.2026 - Спорт</description>
-      <pubDate>2026-06-17</pubDate>
+      <title>Тест епизода</title>
+      <description>Тест - автоматизација</description>
+      <pubDate>2026-07-15</pubDate>
       <enclosure url="PENDING_MP3_URL" type="audio/mpeg" length="0"/>
-      <itunes:summary>Мундокас 17.06.2026 - Спорт</itunes:summary>
-      <category>Спорт</category>
-    </item>
-    <item>
-      <title>Азир Алиу 18.06.2026</title>
-      <description>Азир Алиу 18.06.2026 - Политика</description>
-      <pubDate>2026-06-18</pubDate>
-      <enclosure url="PENDING_MP3_URL" type="audio/mpeg" length="0"/>
-      <itunes:summary>Азир Алиу 18.06.2026 - Политика</itunes:summary>
-      <category>Политика</category>
-    </item>
-    <item>
-      <title>Мундокаст 21.06.2026</title>
-      <description>Мундокаст 21.06.2026 - Спорт</description>
-      <pubDate>2026-06-21</pubDate>
-      <enclosure url="PENDING_MP3_URL" type="audio/mpeg" length="0"/>
-      <itunes:summary>Мундокаст 21.06.2026 - Спорт</itunes:summary>
-      <category>Спорт</category>
-    </item>
-    <item>
-      <title>Мундокаст 24.06.2026</title>
-      <description>Мундокаст 24.06.2026 - Спорт</description>
-      <pubDate>2026-06-24</pubDate>
-      <enclosure url="PENDING_MP3_URL" type="audio/mpeg" length="0"/>
-      <itunes:summary>Мундокаст 24.06.2026 - Спорт</itunes:summary>
-      <category>Спорт</category>
-    </item>
-    <item>
-      <title>Мундокаст 28.06.2026</title>
-      <description>Мундокаст 28.06.2026 - Спорт</description>
-      <pubDate>2026-06-28</pubDate>
-      <enclosure url="PENDING_MP3_URL" type="audio/mpeg" length="0"/>
-      <itunes:summary>Мундокаст 28.06.2026 - Спорт</itunes:summary>
-      <category>Спорт</category>
-    </item>
-    <item>
-      <title>Мундокаст 01.07.2026</title>
-      <description>Мундокаст 01.07.2026 - Спорт</description>
-      <pubDate>2026-07-01</pubDate>
-      <enclosure url="PENDING_MP3_URL" type="audio/mpeg" length="0"/>
-      <itunes:summary>Мундокаст 01.07.2026 - Спорт</itunes:summary>
-      <category>Спорт</category>
-    </item>
-    <item>
-      <title>Мундокаст 01.07.2026 NEW</title>
-      <description>Мундокаст 01.07.2026 NEW - Спорт</description>
-      <pubDate>2026-07-01</pubDate>
-      <enclosure url="PENDING_MP3_URL" type="audio/mpeg" length="0"/>
-      <itunes:summary>Мундокаст 01.07.2026 NEW - Спорт</itunes:summary>
-      <category>Спорт</category>
-    </item>
-    <item>
-      <title>Мундокаст 06.07.2026</title>
-      <description>Мундокаст 06.07.2026 - Спорт</description>
-      <pubDate>2026-07-06</pubDate>
-      <enclosure url="PENDING_MP3_URL" type="audio/mpeg" length="0"/>
-      <itunes:summary>Мундокаст 06.07.2026 - Спорт</itunes:summary>
-      <category>Спорт</category>
-    </item>
-    <item>
-      <title>Радмила Секеринска 08.07.2026</title>
-      <description>Радмила Секеринска 08.07.2026 - Политика</description>
-      <pubDate>2026-07-08</pubDate>
-      <enclosure url="PENDING_MP3_URL" type="audio/mpeg" length="0"/>
-      <itunes:summary>Радмила Секеринска 08.07.2026 - Политика</itunes:summary>
-      <category>Политика</category>
-    </item>
-    <item>
-      <title>Мундокаст 11.07.2026</title>
-      <description>Мундокаст 11.07.2026 - Спорт</description>
-      <pubDate>2026-07-11</pubDate>
-      <enclosure url="PENDING_MP3_URL" type="audio/mpeg" length="0"/>
-      <itunes:summary>Мундокаст 11.07.2026 - Спорт</itunes:summary>
-      <category>Спорт</category>
+      <itunes:summary>Тест епизода</itunes:summary>
     </item>
   </channel>
 </rss>
